@@ -1,0 +1,5 @@
+paths:
+  phenodata_file: "phenodata_placenta_1_2.tsv"
+  raw_archives_folder: "data/raw"
+  extracted_raw_folder: "data/extracted"
+  results_folder: "data/results"

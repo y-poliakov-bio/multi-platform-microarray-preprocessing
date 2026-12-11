@@ -1,0 +1,11 @@
+Package: hgu133plus2hsentrezgcdf
+Title: hgu133plus2hsentrezgcdf
+Version: 1.87.1
+Created: Sun Apr 26 17:52:06 2026
+Author: The Bioconductor Project
+Description: A package containing an environment representing the HGU133Plus2_Hs_ENTREZG.cdf file.
+Maintainer: Biocore Package Maintainer <maintainer@bioconductor.org>
+License: LGPL
+biocViews: AnnotationData, AffymetrixChip, cdf, hgu133plus2hsentrezg, Homo_sapiens
+Depends: utils
+Imports: AnnotationDbi

@@ -1,0 +1,106 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below, and also cite the
+  original publications of the GEO series you use (listed under references).
+title: "Multi-Platform Microarray Preprocessing Pipeline"
+type: software
+authors:
+  - family-names: Poliakov
+    given-names: Yehor
+    orcid: "https://orcid.org/0009-0004-7322-247X"
+license: MIT
+repository-code: "https://github.com/y-poliakov-bio/multi-platform-microarray-preprocessing"
+abstract: >-
+  Platform-specific preprocessing of six placenta GEO series (GSE9984,
+  GSE122214, GSE37901, GSE100051, GSE28551, GSE93520) on four microarray
+  platforms (Affymetrix, Illumina, ABI, Agilent), from raw GEO files to one
+  gene-level matrix of protein-coding genes (Entrez IDs) per series.
+keywords:
+  - microarray
+  - gene expression
+  - placenta
+  - GEO
+  - preprocessing
+  - normalization
+  - R
+  - Bioconductor
+references:
+  - type: article
+    title: "Profiling gene expression in human placentae of different gestational ages: an OPRU Network and UW SCOR Study"
+    authors:
+      - family-names: Mikheev
+        given-names: Andrei M.
+      - name: "et al."
+    journal: "Reproductive Sciences"
+    year: 2008
+    volume: 15
+    issue: 9
+    start: 866
+    end: 877
+    doi: "10.1177/1933719108322425"
+    notes: "Source of GEO series GSE9984"
+  - type: article
+    title: "The placental transcriptome of the first-trimester placenta is affected by in vitro fertilization and embryo transfer"
+    authors:
+      - family-names: Zhao
+        given-names: Liang
+      - name: "et al."
+    journal: "Reproductive Biology and Endocrinology"
+    year: 2019
+    volume: 17
+    issue: 1
+    start: 50
+    doi: "10.1186/s12958-019-0494-7"
+    notes: "Source of GEO series GSE122214"
+  - type: article
+    title: "Mid-gestational gene expression profile in placenta and link to pregnancy complications"
+    authors:
+      - family-names: Uusküla
+        given-names: Liis
+      - name: "et al."
+    journal: "PLoS ONE"
+    year: 2012
+    volume: 7
+    issue: 11
+    start: e49248
+    doi: "10.1371/journal.pone.0049248"
+    notes: "Source of GEO series GSE37901"
+  - type: article
+    title: "Comparative analysis of mouse and human placentae across gestation reveals species-specific regulators of placental development"
+    authors:
+      - family-names: Soncin
+        given-names: Francesca
+      - name: "et al."
+    journal: "Development"
+    year: 2018
+    volume: 145
+    issue: 2
+    doi: "10.1242/dev.156273"
+    notes: "Source of GEO series GSE100051"
+  - type: article
+    title: "Differences in gene expression between first and third trimester human placenta: a microarray study"
+    authors:
+      - family-names: Sitras
+        given-names: Vasilis
+      - name: "et al."
+    journal: "PLoS ONE"
+    year: 2012
+    volume: 7
+    issue: 3
+    start: e33294
+    doi: "10.1371/journal.pone.0033294"
+    notes: "Source of GEO series GSE28551"
+  - type: article
+    title: "Villi-specific Gene Expression Reveals Novel Prognostic Biomarkers in Multiple Human Cancers"
+    authors:
+      - family-names: Zhang
+        given-names: Botao
+      - name: "et al."
+    journal: "Journal of Cancer"
+    year: 2017
+    volume: 8
+    issue: 14
+    start: 2793
+    end: 2801
+    doi: "10.7150/jca.19787"
+    notes: "Source of GEO series GSE93520"

@@ -1,0 +1,15 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+.env
+
+# Raw files extracted from data/raw/*.tar.xz by extract_raw_data.R
+data/extracted/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
