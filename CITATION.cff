@@ -4,6 +4,7 @@ message: >-
   original publications of the GEO series you use (listed under references).
 title: "Multi-Platform Microarray Preprocessing Pipeline"
 type: software
+doi: "10.5281/zenodo.25168135"
 authors:
   - family-names: Poliakov
     given-names: Yehor

@@ -1,4 +1,5 @@
 # Multi-Platform Microarray Preprocessing Pipeline
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25168135.svg)](https://doi.org/10.5281/zenodo.25168135)
 
 Platform-specific preprocessing of six placenta GEO series on four microarray
 platforms (Affymetrix, Illumina, ABI, Agilent). The pipeline goes from the raw
@@ -91,7 +92,7 @@ pipeline can run offline. If you use them, cite the original study of each serie
 
 ## Citation and licence
 
-Cite this pipeline with the metadata in [`CITATION.cff`](CITATION.cff) (GitHub
+Cite this pipeline as [doi:10.5281/zenodo.25168135](https://doi.org/10.5281/zenodo.25168135) (all versions), with the metadata in [`CITATION.cff`](CITATION.cff) (GitHub
 shows it under "Cite this repository").
 
 The code is under the [MIT licence](LICENSE). The GEO data in `data/raw/` and the
